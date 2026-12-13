@@ -9,18 +9,18 @@ INSERT INTO DEPARTMENT_2 (DEPT_ID, DEPT_NAME, STUDENT_CNT) VALUES (4, 'MECH', 3)
 
 INSERT INTO STUDENT_2 (REG_NO, NAME, GENDER, AGE, DEPTID, SEMESTER)
 VALUES 
-(101, 'Aarav Sharma', 'M', 20, 1, 4),
-(102, 'Ananya Mishra', 'F', 19, 1, 2),
-(103, 'Aditi Reddy', 'F', 21, 1, 6),
-(104, 'Manish Verma', 'M', 22, 1, 8),
-(105, 'Arjun Kapoor', 'M', 18, 2, 2),
-(106, 'Meena Iyer', 'F', 20, 2, 5),
-(107, 'Rohit Gupta', 'M', 19, 2, 3),
-(108, 'Simran Kaur', 'F', 21, 3, 7),
-(109, 'Soham Nair', 'M', 20, 3, 4),
-(110, 'Anjali Jain', 'F', 18, 3, 1),
-(111, 'Rahul Bose', 'M', 19, 4, 2),
-(112, 'Madhuri Rao', 'F', 22, 4, 6);
+(101, 'jame mwila', 'M', 20, 1, 4),
+(102, 'Aaron Banda', 'F', 19, 1, 2),
+(103, 'Zulu Clive', 'F', 21, 1, 6),
+(104, 'Mwewa Phiri', 'M', 22, 1, 8),
+(105, 'Ruth Daka', 'M', 18, 2, 2),
+(106, 'Sarah londoni ', 'F', 20, 2, 5),
+(107, 'Elizabeth joker', 'M', 19, 2, 3),
+(108, 'stephenson phiri', 'F', 21, 3, 7),
+(109, 'Jane Doe', 'M', 20, 3, 4),
+(110, 'thomas manda', 'F', 18, 3, 1),
+(111, 'chipili mwiche', 'M', 19, 4, 2),
+(112, 'jason bwalya', 'F', 22, 4, 6);
 
 SELECT * FROM DEPARTMENT_2;
 
