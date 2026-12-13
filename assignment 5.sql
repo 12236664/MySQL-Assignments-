@@ -2,12 +2,12 @@ CREATE TABLE EMPLOYEE_2 ( EMPID INT PRIMARY KEY, EMPNAME VARCHAR(50), JOB VARCHA
 
 INSERT INTO EMPLOYEE_2 (EMPID, EMPNAME, JOB, DOB, SALARY, DEPTNO, GENDER)
 VALUES
-(1, 'Aarav', 'Manager', '1990-04-10', 75000.00, 101, 'M'),
-(2, 'Ananya', 'Engineer', '1985-08-15', 60000.00, 102, 'F'),
-(3, 'Rohit', 'Technician', '1992-08-20', 45000.00, 101, 'M'),
-(4, 'Isha', 'Clerk', '1995-12-01', 30000.00, 103, 'F'),
-(5, 'Kabir', 'Manager', '1988-04-18', 80000.00, 104, 'M'),
-(6, 'Meera', 'Engineer', '1993-08-08', 55000.00, 102, 'F');
+(1, 'Enock', 'Manager', '1990-04-10', 75000.00, 101, 'M'),
+(2, 'Rodgers', 'Engineer', '1985-08-15', 60000.00, 102, 'F'),
+(3, 'levy', 'Technician', '1992-08-20', 45000.00, 101, 'M'),
+(4, 'peter', 'Clerk', '1995-12-01', 30000.00, 103, 'F'),
+(5, 'Aaron', 'Manager', '1988-04-18', 80000.00, 104, 'M'),
+(6, 'Daka', 'Engineer', '1993-08-08', 55000.00, 102, 'F');
 
 SELECT SQRT(SALARY) AS SalarySQRT FROM EMPLOYEE_2;
 
